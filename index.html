@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NUMI | A new you. A world of possibilities.</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,700&display=swap" rel="stylesheet">
+<style>
+  /* 1. Brand colours: change them here and the whole page updates */
+  :root { --burgundy:#641C2B; --wine:#7B2938; --ivory:#F7F1E8; --rose:#E7D5D2; --gold:#D9B96E; --line:1px solid currentColor; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  /* The faint dots give the background a paper feel */
+  body { background:var(--ivory) radial-gradient(#641c2b12 1px, transparent 1px) 0 0/5px 5px; color:var(--burgundy); font:18px/1.6 'DM Sans', Arial, sans-serif; }
+  .wrap { max-width:1120px; margin:auto; padding-left:24px; padding-right:24px; }
+  a { color:inherit; }
+  a:focus-visible { outline:3px solid var(--wine); outline-offset:4px; }
+  h1, h2, h3, .logo, .num { font-family:'DM Serif Display', Georgia, serif; font-weight:400; line-height:1.02; }
+  .label { font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.14em; }
+
+  /* 2. Masthead, like the top of a newspaper */
+  .strip { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; padding-top:12px; padding-bottom:12px; }
+  .logo { display:block; text-align:center; font-size:clamp(72px,17vw,190px); letter-spacing:.06em; border-top:var(--line); }
+  nav { display:flex; justify-content:center; gap:32px; border-top:var(--line); border-bottom:4px double; padding:10px; }
+
+  /* 3. Front page */
+  .hero { display:grid; grid-template-columns:2fr 1fr; }
+  .lead { padding:48px 32px 56px 0; border-right:var(--line); }
+  h1 { font-size:clamp(50px,8vw,108px); margin:16px 0; animation:rise .7s ease-out; }
+  h1 em { display:block; padding-left:.6em; color:var(--wine); }
+  aside { padding:48px 0 48px 32px; align-self:end; }
+  aside p { margin-bottom:24px; }
+  .button { display:inline-block; background:var(--burgundy); color:var(--ivory); padding:14px 22px; text-decoration:none; border:1px solid var(--burgundy); transition:.2s; }
+  .button:hover { background:var(--gold); color:var(--burgundy); }
+
+  .ticker { background:var(--burgundy); color:var(--gold); text-align:center; padding:14px 24px; }
+
+  /* 4. Course feature: offset blocks layered like a magazine spread */
+  .feature { display:grid; grid-template-columns:5fr 7fr; padding-top:96px; padding-bottom:96px; align-items:start; }
+  .cover { background:var(--burgundy); color:var(--ivory); padding:40px 32px 56px; position:relative; z-index:1; box-shadow:14px 14px 0 var(--gold); }
+  h2 { font-size:clamp(40px,5vw,64px); margin:24px 0; }
+  .contents { background:var(--rose); padding:40px 32px 24px 56px; margin:56px 0 0 -16px; }
+  ol { list-style:none; margin-top:16px; }
+  li { display:grid; grid-template-columns:52px 1fr auto; gap:12px; align-items:center; border-top:var(--line); padding:18px 0; transition:padding .2s; }
+  li:hover { padding-left:10px; }
+  .num { font-size:34px; }
+  h3 { font-size:23px; line-height:1.2; }
+  .time { font-size:14px; white-space:nowrap; }
+
+  /* 5. About */
+  .about { display:grid; grid-template-columns:1fr 2fr; gap:32px; border-top:4px double; padding-top:56px; padding-bottom:96px; }
+  .about p { font:clamp(25px,3vw,36px)/1.35 'DM Serif Display', Georgia, serif; }
+  footer { background:var(--wine); color:var(--ivory); padding:40px 24px; text-align:center; }
+
+  /* 6. Phones: stack everything in one column */
+  @media (max-width:760px) {
+    .hero, .feature, .about { grid-template-columns:1fr; }
+    .lead { border-right:0; border-bottom:var(--line); padding-right:0; }
+    aside { padding-left:0; }
+    .contents { margin:14px 0 0; padding:32px 20px 16px; }
+  }
+  @keyframes rise { from { opacity:0; transform:translateY(20px); } }
+  @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="strip label"><span>Issue No. 01</span><span>The change issue</span><span>For curious minds</span></div>
+  <div class="logo">NUMI</div>
+  <nav class="label" aria-label="Main"><a href="#course">Course</a><a href="#about">About</a></nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="lead">
+      <div class="label">The front page</div>
+      <h1>A new you. <em>A world of possibilities.</em></h1>
+    </div>
+    <aside>
+      <p>Talent needs a chance to grow. NUMI is an independent learning project that makes knowledge easier to reach and easier to use.</p>
+      <a class="button" href="#course">See the first course</a>
+    </aside>
+  </div>
+
+  <div class="ticker label">Plot twist: you can learn this.</div>
+
+  <section class="wrap feature" id="course">
+    <div class="cover">
+      <div class="label">Cover story · In development</div>
+      <h2>Understanding Change Management</h2>
+      <p>From understanding change to making change happen. Six modules, about 2 hours and 20 minutes, for beginner to intermediate learners. The course is now being developed.</p>
+    </div>
+    <div class="contents">
+      <div class="label">Inside this issue</div>
+      <ol>
+        <li><span class="num">1</span><h3>Understanding organisational change</h3><span class="time">20 min</span></li>
+        <li><span class="num">2</span><h3>The human side of change</h3><span class="time">25 min</span></li>
+        <li><span class="num">3</span><h3>Change management frameworks</h3><span class="time">30 min</span></li>
+        <li><span class="num">4</span><h3>Stakeholder engagement and change leadership</h3><span class="time">20 min</span></li>
+        <li><span class="num">5</span><h3>Designing and implementing change</h3><span class="time">25 min</span></li>
+        <li><span class="num">6</span><h3>Measuring and sustaining change</h3><span class="time">20 min</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap about" id="about">
+    <div><div class="label">A note from NUMI</div><h2>Why NUMI</h2></div>
+    <p>NUMI comes from “New Me”. Many talented young people, especially in Myanmar, do not have access to quality resources or guidance. With opportunity and support, their potential can shine.</p>
+  </section>
+</main>
+
+<footer class="label">NUMI is an independent portfolio project.</footer>
+</body>
+</html>
