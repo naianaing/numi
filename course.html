@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understanding Change Management | NUMI</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--burgundy:#641C2B;--wine:#4A1320;--ivory:#F7F1E8;--rose:#EDE2DA;--ink:#2B1A1D;--rule:#641c2b55}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:17px/1.65 'Instrument Sans',Arial,sans-serif;overflow-wrap:break-word}
+.wrap{width:min(1120px,100% - 40px);margin:auto}
+h1,h2,h3,.logo,.num{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;color:var(--burgundy);line-height:1.18}
+h1{font-size:clamp(40px,6vw,72px);margin:12px 0}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:20px}
+h3{font-size:24px;margin:28px 0 8px}
+p,ul{margin-bottom:16px}ul{padding-left:22px}
+a{color:var(--burgundy);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--burgundy);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--ivory);padding:8px;z-index:2}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:3px double var(--burgundy)}
+.logo{font-size:38px;letter-spacing:.1em;text-decoration:none}
+.label{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--burgundy)}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:64px;padding:40px 0 80px}
+nav{position:sticky;top:16px;align-self:start;font-size:15px;max-height:95vh;overflow:auto;padding:4px}
+nav a,nav span.soon{display:block;padding:8px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+nav span.soon{color:#6b5558}
+main{max-width:720px}
+section{scroll-margin-top:16px;border-top:3px double var(--burgundy);padding:32px 0 40px}
+section:first-child{border:0;padding-top:0}
+.info{display:flex;flex-wrap:wrap;gap:8px 48px;background:var(--wine);color:var(--ivory);padding:20px 24px;margin-top:24px}
+.info strong{display:block;font:30px 'Libre Caslon Display',Georgia,serif}
+.outcomes{list-style:none;padding:0;border-top:1px solid var(--burgundy)}
+.outcomes li{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;padding:20px 0;border-bottom:1px solid var(--rule)}
+.num{font-size:38px}
+.box{background:var(--rose);padding:20px 24px;margin:24px 0;border-left:4px solid var(--burgundy)}
+.box>:last-child{margin-bottom:0}.box h3{margin-top:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.two .box{margin:0 0 16px;border-left:0;border-top:4px solid var(--burgundy)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--burgundy);margin-bottom:16px}
+.steps div{padding:16px}.steps div+div{border-left:1px solid var(--burgundy)}
+.q{margin:24px 0}.q p{margin-bottom:8px}
+button{font:inherit;display:block;width:100%;text-align:left;background:var(--ivory);color:var(--ink);border:1px solid var(--burgundy);padding:12px 16px;margin-bottom:8px;cursor:pointer}
+button:hover{box-shadow:inset 4px 0 var(--burgundy)}
+button[aria-pressed=true]{background:var(--burgundy);color:var(--ivory)}
+.feedback:not(:empty){border:2px solid var(--burgundy);background:var(--ivory);padding:12px 16px}
+textarea{width:100%;min-height:130px;font:inherit;padding:12px;border:1px solid var(--burgundy);background:#fff}
+.refs p{padding-left:32px;text-indent:-32px;overflow-wrap:anywhere}
+@media(max-width:760px){.layout,.two,.steps{grid-template-columns:minmax(0,1fr)}.layout{gap:24px}nav{position:static;max-height:none}.steps div+div{border-left:0;border-top:1px solid var(--burgundy)}.outcomes li{grid-template-columns:48px 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header><a class="logo" href="index.html">NUMI</a><a href="index.html">Back to homepage</a></header>
+<div class="layout">
+<nav aria-label="Course sections">
+<a href="#overview">Course overview</a>
+<a href="#outcomes">Learning outcomes</a>
+<a href="#module1"><strong>Module 1</strong> introduction</a>
+<a href="#change">1.1 Organisational change</a>
+<a href="#drivers">1.2 Why organisations change</a>
+<a href="#pestle">1.3 PESTLE</a>
+<a href="#scale">1.4 Scale of change</a>
+<a href="#approach">1.5 Planned and emergent</a>
+<a href="#lewin">1.6 Lewin’s approach</a>
+<a href="#scenario">1.7 Scenario</a>
+<a href="#reflection">1.8 Reflection</a>
+<a href="#quiz">1.9 Knowledge check</a>
+<a href="#takeaways">Key takeaways</a>
+<a href="#references">References</a>
+<span class="soon">2. The Human Side of Change (25 min), coming soon</span>
+<span class="soon">3. Change Management Frameworks (30 min), coming soon</span>
+<span class="soon">4. Stakeholder Engagement and Change Leadership (20 min), coming soon</span>
+<span class="soon">5. Designing and Implementing Change (25 min), coming soon</span>
+<span class="soon">6. Measuring and Sustaining Change (20 min), coming soon</span>
+</nav>
+
+<main id="main">
+<section id="overview">
+<span class="label">Cover story</span>
+<h1>Understanding Change Management</h1>
+<p><em>From understanding change to making change happen</em></p>
+<p>New systems, services and ways of working all ask people to change. This course explores why organisations change, how people experience it and how to guide it thoughtfully.</p>
+<h3>Who this course is for</h3>
+<p>Beginner and intermediate adult learners interested in leadership, organisational development, professional growth or workplace transformation. No previous study is needed.</p>
+<div class="info"><p style="margin:0"><span class="label" style="color:#D9B96E">Duration</span><strong>2 hours and 20 minutes</strong></p><p style="margin:0"><span class="label" style="color:#D9B96E">Structure</span><strong>6 modules</strong></p></div>
+<p style="margin-top:12px">Module 1 is available now. Modules 2 to 6 are in development.</p>
+</section>
+
+<section id="outcomes">
+<h2>By the end of this course, you will be able to:</h2>
+<ol class="outcomes">
+<li><span class="num" aria-hidden="true">01</span>Explain why organisations change and how organisational change happens.</li>
+<li><span class="num" aria-hidden="true">02</span>Recognise how organisational change affects individuals and teams.</li>
+<li><span class="num" aria-hidden="true">03</span>Compare different change management frameworks and when they may be useful.</li>
+<li><span class="num" aria-hidden="true">04</span>Develop stakeholder engagement strategies and approaches to change leadership.</li>
+<li><span class="num" aria-hidden="true">05</span>Design a practical change plan for an organisational situation.</li>
+<li><span class="num" aria-hidden="true">06</span>Identify appropriate measures to evaluate and sustain organisational change.</li>
+</ol>
+</section>
+
+<section id="module1">
+<span class="label">Module 1 · 20 minutes</span>
+<h2>Understanding Organisational Change</h2>
+<p>Before you can guide a change, you need to understand it. This module asks four questions: what is changing, why, how much and how?</p>
+<div class="box"><h3>Module objectives</h3><p>By the end of this module, you should be able to:</p><ul>
+<li>Distinguish organisational change from change management.</li>
+<li>Identify internal and external drivers of organisational change.</li>
+<li>Distinguish incremental from transformational change.</li>
+<li>Compare planned and emergent approaches to change.</li>
+</ul></div>
+</section>
+
+<section id="change">
+<span class="label">1.1 · What is changing?</span>
+<h2>Understanding organisational change</h2>
+<div class="two">
+<div class="box"><h3>Organisational change</h3><p>A shift in how an organisation works, such as its goals, structure, processes, technology or culture (shared values, beliefs and habits).</p></div>
+<div class="box"><h3>Change management</h3><p>The work of planning for a change and supporting the people affected by it.</p></div>
+</div>
+<p><span class="label">Fictional example</span>A library introduces online booking. That is the organisational change. Asking staff what worries them, training them and helping members who are not online are change management.</p>
+<p><em>Next: what might have prompted the library to act?</em></p>
+</section>
+
+<section id="drivers">
+<span class="label">1.2 · Why change?</span>
+<h2>Internal and external drivers</h2>
+<p>A <strong>driver</strong> is a pressure or opportunity that prompts change.</p>
+<div class="two">
+<div class="box"><h3>Internal: starts inside</h3><ul><li>A new strategy</li><li>Slow or unclear processes</li><li>Staff feedback or turnover</li><li>Plans for growth</li></ul></div>
+<div class="box"><h3>External: starts outside</h3><ul><li>New technology</li><li>New laws or policies</li><li>Changing customer needs</li><li>Economic conditions or a crisis</li></ul></div>
+</div>
+<p>Drivers often combine. The library may face new member expectations (external) and a slow paper system (internal).</p>
+<div id="sort"><h3>Activity: where does the driver start?</h3></div>
+<p><em>Next: a tool for looking more carefully at the outside world.</em></p>
+</section>
+
+<section id="pestle">
+<span class="label">1.3 · Look outside</span>
+<h2>PESTLE analysis</h2>
+<p>PESTLE is a framework for examining external factors that could affect an organisation’s decisions (CIPD, 2025). For a fictional food shop, you might ask about:</p>
+<div class="two">
+<div class="box"><p><strong>Political:</strong> Could trade policy affect supplies?</p><p><strong>Economic:</strong> Are rising costs changing what customers buy?</p><p><strong>Social:</strong> Are eating habits changing? CIPD calls this “sociological”.</p></div>
+<div class="box"><p><strong>Technological:</strong> Do customers expect mobile payment?</p><p><strong>Legal:</strong> Has food labelling law changed?</p><p><strong>Environmental:</strong> Could flooding disrupt deliveries?</p></div>
+</div>
+<p>A list is only the start. Decide which factors matter most, what evidence you have and what action may be needed. PESTLE does not examine internal drivers.</p>
+<p><em>Next: once a driver prompts change, how big is that change?</em></p>
+</section>
+
+<section id="scale">
+<span class="label">1.4 · How much?</span>
+<h2>Incremental and transformational change</h2>
+<p>Nadler and Tushman (1989) distinguish incremental change from larger strategic change that reshapes an organisation. This course uses “transformational” for that deeper kind of change.</p>
+<div class="two">
+<div class="box"><h3>Incremental</h3><p>Step-by-step improvement to current ways of working.</p><p><em>Fictional example:</em> A clinic sends appointment reminders one day earlier.</p></div>
+<div class="box"><h3>Transformational</h3><p>A deep shift in what an organisation does or how it works.</p><p><em>Fictional example:</em> A clinic moves from single appointments to long-term community health programmes, with new roles, funding and measures.</p></div>
+</div>
+<p>Judge the depth and reach of a change, not only its speed or technology. Many small changes can also build into a major shift.</p>
+<p><em>Next: scale tells us how much changes. It does not tell us how the change develops.</em></p>
+</section>
+
+<section id="approach">
+<span class="label">1.5 · How does it develop?</span>
+<h2>Planned and emergent change</h2>
+<div class="two">
+<div class="box"><h3>Planned</h3><p>Deliberately designed, with intended goals and actions.</p><p><strong>Useful for:</strong> coordinating people and resources.</p><p><strong>Watch for:</strong> a plan that ignores new information.</p></div>
+<div class="box"><h3>Emergent</h3><p>Develops as people respond and adapt over time.</p><p><strong>Useful for:</strong> learning in uncertain situations.</p><p><strong>Watch for:</strong> teams drifting in different directions.</p></div>
+</div>
+<p>Emergent change can involve continuous adjustments as people respond to everyday situations. Weick and Quinn (1999) describe <strong>continuous change</strong> as ongoing, evolving adjustments to work practices rather than a single planned intervention.</p>
+<p><em>Fictional example:</em> A school plans a new timetable. Over the term, teachers develop their own ways to share rooms, and these habits spread. The change is both planned and emergent.</p>
+<p><em>Next: one early way of thinking about how to make a change last.</em></p>
+</section>
+
+<section id="lewin">
+<span class="label">1.6 · A foundational idea</span>
+<h2>Lewin’s three steps</h2>
+<p>Kurt Lewin studied how groups behave and change. His work on group dynamics and social change is commonly associated with a three-step way of thinking about change (Lewin, 1947):</p>
+<div class="steps"><div><strong>1. Unfreezing</strong><br>Where needed, loosen current habits.</div><div><strong>2. Moving</strong><br>Move to a new level.</div><div><strong>3. Freezing</strong><br>Help the new level last. Often called “refreezing”.</div></div>
+<p><em>Fictional example:</em> A team reviews why handovers are missed, tries a shared checklist, then makes it part of the daily routine.</p>
+<p>The steps are a simple guide. “Freezing” does not mean nothing may change again. You will compare frameworks in Module 3.</p>
+</section>
+
+<section id="scenario">
+<span class="label">1.7 · Fictional scenario</span>
+<h2>The evening learning centre</h2>
+<p>A community centre teaches evening classes in person. Attendance is falling because many learners now work late. Paper records take tutors a long time. The director proposes moving every class online next month.</p>
+<div class="box"><h3>Who is affected?</h3><ul>
+<li><strong>Working learners</strong> want flexible times.</li>
+<li><strong>Some older learners</strong> value meeting in person and lack confidence online.</li>
+<li><strong>Tutors</strong> want less paperwork but have little online teaching experience.</li>
+<li><strong>The director</strong> needs attendance to recover within the budget.</li>
+</ul></div>
+<p>There is no single perfect answer. Consider the needs of different stakeholders, the resources available and the risks of moving too quickly. Choose an option, then compare what each one offers and risks.</p>
+<div id="choice"></div>
+</section>
+
+<section id="reflection">
+<span class="label">1.8 · Your experience</span>
+<h2>Reflection</h2>
+<p>Think of a change at work, school or in a community group. You can use brief notes or a real example; there is no single correct answer, so focus on explaining your reasoning. Your notes are <strong>not saved</strong>. Copy them before you leave or refresh the page.</p>
+<p><label for="r1">What changed, and which internal or external drivers prompted it?</label><textarea id="r1"></textarea></p>
+<p><label for="r2">Was it incremental or transformational? Planned, emergent or both? What makes you think so?</label><textarea id="r2"></textarea></p>
+<p><label for="r3">Who was affected differently, and what support would you offer next time?</label><textarea id="r3"></textarea></p>
+</section>
+
+<section id="quiz">
+<span class="label">1.9</span>
+<h2>Knowledge check</h2>
+<p>Five questions. Choose an answer to see why, and try again as often as you like. Scores are not saved.</p>
+<div id="questions"></div>
+</section>
+
+<section id="takeaways">
+<h2>Key takeaways</h2>
+<div class="box"><ul>
+<li><strong>What:</strong> organisational change is the shift; change management plans for it and supports people.</li>
+<li><strong>Why:</strong> drivers start inside or outside, and often combine.</li>
+<li><strong>How much:</strong> change may be incremental or transformational.</li>
+<li><strong>How:</strong> change may be planned, emergent or both.</li>
+<li><strong>Lasting:</strong> Lewin reminds us that a new level needs support to last.</li>
+</ul></div>
+<p><em>Coming next, in development:</em> Module 2, The Human Side of Change.</p>
+</section>
+
+<section id="references" class="refs">
+<h2>References</h2>
+<p>CIPD. (2025, March 21). <em>PESTLE analysis</em> [Factsheet]. <a href="https://www.cipd.org/uk/knowledge/factsheets/pestle-analysis-factsheet/">https://www.cipd.org/uk/knowledge/factsheets/pestle-analysis-factsheet/</a></p>
+<p>Lewin, K. (1947). Frontiers in group dynamics: Concept, method and reality in social science; social equilibria and social change. <em>Human Relations, 1</em>(1), 5–41. <a href="https://doi.org/10.1177/001872674700100103">https://doi.org/10.1177/001872674700100103</a></p>
+<p>Nadler, D. A., &amp; Tushman, M. L. (1989). Organizational frame bending: Principles for managing reorientation. <em>The Academy of Management Executive, 3</em>(3), 194–204. <a href="https://doi.org/10.5465/ame.1989.4274738">https://doi.org/10.5465/ame.1989.4274738</a></p>
+<p>Weick, K. E., &amp; Quinn, R. E. (1999). Organizational change and development. <em>Annual Review of Psychology, 50</em>, 361–386. <a href="https://doi.org/10.1146/annurev.psych.50.1.361">https://doi.org/10.1146/annurev.psych.50.1.361</a></p>
+</section>
+</main>
+</div>
+</div>
+<script>
+// ask(where, question, answers). Each answer: [text, is it correct?, feedback]
+let count = 0;
+function ask(place, question, answers){
+  const id = "q" + (++count);
+  const group = document.createElement("div");
+  group.className = "q";
+  group.setAttribute("role", "group");
+  group.setAttribute("aria-labelledby", id);
+  group.innerHTML = '<p id="' + id + '"><strong>' + question + "</strong></p>";
+  const feedback = document.createElement("p");
+  feedback.className = "feedback";
+  feedback.setAttribute("role", "status");
+  answers.forEach(([text, right, why]) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = text;
+    button.setAttribute("aria-pressed", "false");
+    button.onclick = () => {
+      group.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", "false"));
+      button.setAttribute("aria-pressed", "true");
+      feedback.textContent = (right === null ? "Trade-off: " : right ? "✓ Correct. " : "✗ Not quite. ") + why;
+    };
+    group.append(button);
+  });
+  group.append(feedback);
+  document.getElementById(place).append(group);
+}
+
+const inside = "This starts in the organisation’s own people, plans or processes.";
+const outside = "This starts in the wider environment.";
+[["A new data protection law", false], ["Staff report a slow approval process", true],
+ ["Customers expect to book by phone app", false], ["Leaders decide to open a second branch", true]]
+.forEach(([item, isIn]) => ask("sort", item, [
+  ["Internal", isIn, isIn ? inside : outside], ["External", !isIn, isIn ? inside : outside]]));
+
+ask("choice", "Which first step would you recommend?", [
+  ["Pilot online versions of two classes with volunteers", null, "Working learners can test flexibility at low risk. Volunteers may not show the needs of less confident learners."],
+  ["Offer a blended class after consulting learners and tutors", null, "This serves more needs and invites concerns early. It takes more tutor time and budget."],
+  ["Change class times and digitise records before going online", null, "This addresses timing and paperwork with less disruption. Very late workers may still miss out."]
+]);
+
+ask("questions", "1. A charity adopts a new donor database. Which is change management?", [
+  ["Moving the old records into the new database", false, "This is a technical task within the change. It does not by itself support the people affected."],
+  ["Planning training and responding to staff concerns", true, "These prepare and support the people affected."],
+  ["Replacing the old database with the new one", false, "This is the organisational change itself."]
+]);
+ask("questions", "2. Which is an external driver for a college?", [
+  ["Students’ complaints about its enrolment process", false, "The problem arises in the college’s own process, so it is internal."],
+  ["A new national rule on student records", true, "The rule comes from outside the college."],
+  ["Its leaders’ new goal to expand online courses", false, "Outside trends may influence it, but the goal as described is set inside."]
+]);
+ask("questions", "3. Which is the clearest example of transformational change?", [
+  ["A shop installs faster payment machines in every branch", false, "It reaches widely, but the basic work stays much the same."],
+  ["A shop extends opening hours and hires more staff", false, "This adds capacity without reshaping what the shop does."],
+  ["A shop becomes a member-owned repair and rental service", true, "Its purpose, services, ownership and roles all change deeply. This is transformational because the organisation's underlying way of operating is reshaped, not simply improved."]
+]);
+ask("questions", "4. How do planned and emergent approaches mainly differ?", [
+  ["Planned change is designed ahead; emergent change develops through adaptation", true, "The difference lies in how the change develops."],
+  ["Planned change is large; emergent change is small", false, "This mixes up approach with scale. Either can be large or small."],
+  ["Planned change involves leaders; emergent change involves only staff", false, "Both can involve leaders and staff."]
+]);
+ask("questions", "5. A team gradually changes how it shares urgent tasks. Nobody designed it, and its main work is the same. This is:", [
+  ["Planned and incremental", false, "The change is small, but nobody designed it."],
+  ["Emergent and transformational", false, "It is emergent, but the team’s main work has not been reshaped."],
+  ["Emergent and incremental", true, "It developed through adaptation, so it is emergent. Because the team's main work remains the same, the change is incremental rather than transformational."]
+]);
+</script>
+</body>
+</html>
